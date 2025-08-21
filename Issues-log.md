@@ -11,3 +11,9 @@ Animations
 Clarity
 
 - board too cluttered after unit deaths (units should change colour and fade out)
+
+Performance
+
+- shadows are too much of a system hog, implement simple alpha based shape shadow beneath each unit
+- iterating through every unit to find new targets in the animation function for unit logic is not very efficient, try using another function for this
+- 
